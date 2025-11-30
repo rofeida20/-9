@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حارس البيئة الصغير</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <audio id="correctSound" src="correct.mp3"></audio>
+  <audio id="wrongSound" src="wrong.mp3"></audio>
+
+  
+  <div class="character">
+    <img src="photo2.jpg" class="char-img">
+    <p id="charText">مرحباً يا بطل! هل أنت مستعد لحماية البيئة؟ لنرى إن كنت بطل البيئة حقًا 🏆🌍💚</p>
+  </div>
+
+  
+  <div class="hud">
+    <div class="score">النقاط: <span id="score">0</span></div>
+    <div class="level">المستوى: <span id="level">1</span></div>
+   
+  </div>
+  <h1 class="title">🌍 حارس البيئة الصغير ♻️</h1>
+  <img 
+    src="photo1.jpg"
+    class="header-image"
+    alt="صورة بيئية">
+  <p class="instructions">اسحب النفايات وضع كل نوع في السلة الصحيحة لربح النقاط ولنجعل كوكبنا نظيفًا وجميلاً!</p>
+
+  <div class="timer" id="timerBox">الوقت: <span id="time">60</span> ثانية</div>
+
+  <div class="items" id="itemsContainer"></div>
+  <div class="items" id="itemsContainer"></div>
+  
+  <div class="bins-container">
+    <div class="bin" data-type="plastic">
+      <img src="photo3.jpg" class="bin-img">
+      <p>بلاستيك</p>
+    </div>
+    <div class="bin" data-type="paper">
+      <img src="photo5.jpg" class="bin-img">
+      <p>ورق</p>
+    </div>
+    <div class="bin" data-type="organic">
+      <img src="photo6.jpg" class="bin-img">
+      <p>عضوي</p>
+    </div>
+    <div class="bin" data-type="glass">
+      <img src="photo4.jpg" class="bin-img">
+      <p>زجاج</p>
+    </div>
+  </div>
+
+  <div id="winScreen" class="win-screen hidden">
+    <div class="win-content">
+      <h2>🎉 مبرووووك يا بطل البيئة! 🎉</h2>
+      <p>لقد أثبت أنك قادر على فرز النفايات وحماية كوكبنا! 🌍💚</p>
+      <img src="photo7.jpg" class="win-img">
+
+      <button id="restartBtn">إعادة اللعب</button>
+    </div>
+  </div>
+
+ 
+  <div id="instructionsScreen" class="instructions-screen">
+    <div class="instructions-content">
+      <h2>📝 طريقة اللعب</h2>
+      <p>مرحبًا يا بطل! 🌍💚</p>
+      <p>في هذه اللعبة عليك فرز النفايات حسب نوعها:</p>
+      <ul>
+        <li> بلاستيك → السلة البلاستيكية</li>
+        <li>📄 ورق → السلة الورقية</li>
+        <li>🍎 عضوي → السلة العضوية</li>
+        <li>زجاج → السلة الزجاجية</li>
+      </ul>
+      <p>كل عنصر تضعه في السلة الصحيحة يكسبك 10 نقاط!</p>
+      <p>حاول إنجاز المهمة قبل انتهاء الوقت! ⏰</p>
+      <button id="startGameBtn">ابدأ اللعب</button>
+    </div>
+  </div>
+
+
+  <div id="feedback" class="speech-bubble"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
